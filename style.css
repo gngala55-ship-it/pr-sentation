@@ -1,0 +1,155 @@
+*{
+    padding: 0;
+    margin: 0;
+     font-family: "Josefin Sans", sans-serif;
+     box-sizing: border-box;
+}
+body{
+    background: linear-gradient(to bottom right, #3c0D0D,#1A1A1A,#2F2F2F);
+}
+
+.APROPOS{
+    width: 100%;
+    height: 100vh;
+    padding: 78px 0px;
+}
+.APROPOS img{
+    height: auto;
+    width: 350px;
+    border-radius: 20px;
+}
+
+.text{
+    width: 550px;
+}
+.text h1{
+    color: aliceblue;
+    font-size: 60px;
+    text-transform: capitalize;
+    margin-bottom: 20px;
+}
+.text h5{
+    color: aliceblue;
+    font-size: 30px;
+    margin-bottom: 26px;
+    letter-spacing: 2px;
+}
+.text h2{
+     color: aliceblue;
+    font-size: 30px;
+    margin-bottom: 26px;
+    letter-spacing: 2px;
+}
+.text li{
+    color:#fcf;
+    font-size: 18px;
+}
+.text p{
+    color:#fcf;
+    letter-spacing: 1px;
+    line-height: 28px;
+    text-align: justify;
+    font-size: 22px;
+    margin-bottom: 45px;
+}
+.main{
+    display: flex;
+    width: 1130px;
+    max-width: 100%;
+    margin: 0 auto;
+    align-items: center;
+    justify-content: space-around;
+}
+span{
+    color: #f84980;
+
+}
+.button-bnt{
+    display: flex;
+    gap: 15px;
+}
+button{
+    background: #f9004d;
+    text-decoration: none;
+    color: white;
+    font-weight:bold;
+    padding: 13px 30px;
+    border-radius: 30px;
+    transition: .4s;
+}
+button:hover{
+    background: transparent;
+    border: 20px solid #f9004d;
+}
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #0056b3;
+  color: white;
+  border-top-left-radius: 7px;
+  border-top-right-radius: 7px;
+}
+
+footer p {
+  margin-bottom: 10px;
+  font-size: 1.1em;
+}
+
+.social-icons a {
+  color: white;
+  margin: 0 10px;
+  font-size: 24px;
+  transition: transform 0.2s, color 0.2s;
+}
+
+.social-icons a:hover {
+  color: #f10c0c;
+  transform: scale(1.2);
+}
+
+
+@media screen and (max-width:600px) {
+.main{
+    align-items: center;
+    flex-direction: column;
+}
+.main img{
+    width: 64px;
+    max-width: none;
+    margin-bottom: 10px;
+}
+.text h1{
+font-size: 28px;
+
+}
+.text h5{
+    font-size: 20px;
+}
+.text p{
+    font-size: 14px;
+}
+.text{
+    width: 100%;
+    text-align: center;
+}
+button{
+    flex:1;
+    margin: 15px 5px;
+}
+  footer {
+    padding: 15px;
+  }
+
+  footer p {
+    font-size: 1em;
+  }
+
+  .social-icons a {
+    font-size: 28px; /* un peu plus grand sur mobile */
+  }
+
+  .social-icons {
+    gap: 20px; /* plus d’espace pour éviter que ça se touche */
+  }
+}
+
